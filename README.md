@@ -1,6 +1,6 @@
-# Projeto 01: Validação de payload com Symfony Validator
+# API de cadastro com validação de payload no Symfony
 
-Projeto de teste que simula a borda de uma API de cadastro em PHP, usando DTO tipado e o componente Symfony Validator para validar a entrada antes que ela chegue ao service ou ao repository.
+Borda de uma API de cadastro em PHP, com DTO tipado e o componente Symfony Validator para validar a entrada antes que ela chegue ao service ou ao repository.
 
 ## O que foi criado
 
